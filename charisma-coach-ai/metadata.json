@@ -1,0 +1,8 @@
+{
+  "name": "Charisma Coach AI",
+  "description": "Upload a video of a presentation or talk to receive an AI-powered analysis of your charisma. Get scores and actionable feedback on your body language, gestures, and facial expressions to improve your public speaking skills.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
